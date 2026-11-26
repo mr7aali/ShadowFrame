@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.8">
+  <resources>
+    <format id="fmt" name="FFVideoFormat1080p24" frameDuration="1/24s" width="1920" height="1080"/>
+    <format id="if0" name="FFVideoFormatRateUndefined" width="2752" height="1536"/>
+    <asset id="img0" name="L1" src="file:///D:/alis-lab/youtube/video_1/assets/references/L1.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
+    <asset id="img1" name="L2" src="file:///D:/alis-lab/youtube/video_1/assets/references/L2.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
+    <asset id="img2" name="L3" src="file:///D:/alis-lab/youtube/video_1/assets/references/L3.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
+    <asset id="img3" name="mara_front" src="file:///D:/alis-lab/youtube/video_1/assets/references/mara_front.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
+    <format id="if1" name="FFVideoFormatRateUndefined" width="2400" height="1792"/>
+    <asset id="img4" name="frank_photo" src="file:///D:/alis-lab/youtube/video_1/assets/references/frank_photo.jpg" start="0s" duration="0s" hasVideo="1" format="if1"/>
+    <asset id="img5" name="L5" src="file:///D:/alis-lab/youtube/video_1/assets/references/L5.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
+    <asset id="img6" name="tess_front" src="file:///D:/alis-lab/youtube/video_1/assets/references/tess_front.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
+    <asset id="img7" name="eli_front" src="file:///D:/alis-lab/youtube/video_1/assets/references/eli_front.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
+    <asset id="img8" name="joyce_front" src="file:///D:/alis-lab/youtube/video_1/assets/references/joyce_front.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
+    <asset id="img9" name="ronnie_front" src="file:///D:/alis-lab/youtube/video_1/assets/references/ronnie_front.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
+    <asset id="img10" name="L6" src="file:///D:/alis-lab/youtube/video_1/assets/references/L6.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
+    <asset id="img11" name="L4" src="file:///D:/alis-lab/youtube/video_1/assets/references/L4.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
+    <asset id="img12" name="L7" src="file:///D:/alis-lab/youtube/video_1/assets/references/L7.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
+    <asset id="vo0" name="vo_01_hook" src="file:///D:/alis-lab/youtube/video_1/assets/voice/vo_01_hook.mp3" start="0s" duration="804/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"/>
+    <asset id="vo1" name="vo_02_setup" src="file:///D:/alis-lab/youtube/video_1/assets/voice/vo_02_setup.mp3" start="0s" duration="4031/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"/>
+    <asset id="vo2" name="vo_03_investigation" src="file:///D:/alis-lab/youtube/video_1/assets/voice/vo_03_investigation.mp3" start="0s" duration="5602/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"/>
+    <asset id="vo3" name="vo_04_complication" src="file:///D:/alis-lab/youtube/video_1/assets/voice/vo_04_complication.mp3" start="0s" duration="3576/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"/>
+    <asset id="vo4" name="vo_05_climax-and-reveal" src="file:///D:/alis-lab/youtube/video_1/assets/voice/vo_05_climax-and-reveal.mp3" start="0s" duration="3935/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"/>
+    <asset id="vo5" name="vo_06_ending" src="file:///D:/alis-lab/youtube/video_1/assets/voice/vo_06_ending.mp3" start="0s" duration="1439/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"/>
+  </resources>
+  <library>
+    <event name="EP001">
+      <project name="EP001 - draft timeline">
+        <sequence format="fmt" duration="19387/24s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <video ref="img0" offset="0/24s" name="Shot 01 - L1 (stand-in)" start="0s" duration="131/24s"><asset-clip ref="vo0" lane="-1" offset="0s" name="vo_01_hook" start="0s" duration="804/24s" audioRole="dialogue"/></video>
+            <video ref="img0" offset="131/24s" name="Shot 02 - L1 (stand-in)" start="0s" duration="171/24s"></video>
+            <video ref="img1" offset="302/24s" name="Shot 03 - L2 (stand-in)" start="0s" duration="211/24s"></video>
+            <video ref="img2" offset="513/24s" name="Shot 04 - L3 (stand-in)" start="0s" duration="120/24s"></video>
+            <video ref="img3" offset="633/24s" name="Shot 05 - mara_front (stand-in)" start="0s" duration="171/24s"></video>
+            <video ref="img2" offset="804/24s" name="Shot 06 - L3 (stand-in)" start="0s" duration="263/24s"><asset-clip ref="vo1" lane="-1" offset="0s" name="vo_02_setup" start="0s" duration="4031/24s" audioRole="dialogue"/></video>
+            <video ref="img4" offset="1067/24s" name="Shot 07 - frank_photo (stand-in)" start="0s" duration="316/24s"></video>
+            <video ref="img3" offset="1383/24s" name="Shot 08 - mara_front (stand-in)" start="0s" duration="284/24s"></video>
+            <video ref="img5" offset="1667/24s" name="Shot 09 - L5 (stand-in)" start="0s" duration="179/24s"></video>
+            <video ref="img6" offset="1846/24s" name="Shot 10 - tess_front (stand-in)" start="0s" duration="189/24s"></video>
+            <video ref="img3" offset="2035/24s" name="Shot 11 - mara_front (stand-in)" start="0s" duration="421/24s"></video>
+            <video ref="img2" offset="2456/24s" name="Shot 12 - L3 (stand-in)" start="0s" duration="242/24s"></video>
+            <video ref="img2" offset="2698/24s" name="Shot 13 - L3 (stand-in)" start="0s" duration="474/24s"></video>
+            <video ref="img6" offset="3172/24s" name="Shot 14 - tess_front (stand-in)" start="0s" duration="337/24s"></video>
+            <video ref="img6" offset="3509/24s" name="Shot 15 - tess_front (stand-in)" start="0s" duration="305/24s"></video>
+            <video ref="img1" offset="3814/24s" name="Shot 16 - L2 (stand-in)" start="0s" duration="284/24s"></video>
+            <video ref="img7" offset="4098/24s" name="Shot 17 - eli_front (stand-in)" start="0s" duration="148/24s"></video>
+            <video ref="img1" offset="4246/24s" name="Shot 18 - L2 (stand-in)" start="0s" duration="315/24s"></video>
+            <video ref="img3" offset="4561/24s" name="Shot 19 - mara_front (stand-in)" start="0s" duration="274/24s"></video>
+            <video ref="img2" offset="4835/24s" name="Shot 20 - L3 (stand-in)" start="0s" duration="179/24s"><asset-clip ref="vo2" lane="-1" offset="0s" name="vo_03_investigation" start="0s" duration="5602/24s" audioRole="dialogue"/></video>
+            <video ref="img8" offset="5014/24s" name="Shot 21 - joyce_front (stand-in)" start="0s" duration="283/24s"></video>
+            <video ref="img9" offset="5297/24s" name="Shot 22 - ronnie_front (stand-in)" start="0s" duration="387/24s"></video>
+            <video ref="img8" offset="5684/24s" name="Shot 23 - joyce_front (stand-in)" start="0s" duration="707/24s"></video>
+            <video ref="img5" offset="6391/24s" name="Shot 24 - L5 (stand-in)" start="0s" duration="340/24s"></video>
+            <video ref="img10" offset="6731/24s" name="Shot 25 - L6 (stand-in)" start="0s" duration="75/24s"></video>
+            <video ref="img9" offset="6806/24s" name="Shot 26 - ronnie_front (stand-in)" start="0s" duration="292/24s"></video>
+            <video ref="img9" offset="7098/24s" name="Shot 27 - ronnie_front (stand-in)" start="0s" duration="265/24s"></video>
+            <video ref="img10" offset="7363/24s" name="Shot 28 - L6 (stand-in)" start="0s" duration="282/24s"></video>
+            <video ref="img3" offset="7645/24s" name="Shot 29 - mara_front (stand-in)" start="0s" duration="264/24s"></video>
+            <video ref="img2" offset="7909/24s" name="Shot 30 - L3 (stand-in)" start="0s" duration="114/24s"></video>
+            <video ref="img6" offset="8023/24s" name="Shot 31 - tess_front (stand-in)" start="0s" duration="584/24s"></video>
+            <video ref="img0" offset="8607/24s" name="Shot 32 - L1 (stand-in)" start="0s" duration="180/24s"></video>
+            <video ref="img6" offset="8787/24s" name="Shot 33 - tess_front (stand-in)" start="0s" duration="198/24s"></video>
+            <video ref="img11" offset="8985/24s" name="Shot 34 - L4 (stand-in)" start="0s" duration="160/24s"></video>
+            <video ref="img6" offset="9145/24s" name="Shot 35 - tess_front (stand-in)" start="0s" duration="453/24s"></video>
+            <video ref="img8" offset="9598/24s" name="Shot 36 - joyce_front (stand-in)" start="0s" duration="547/24s"></video>
+            <video ref="img11" offset="10145/24s" name="Shot 37 - L4 (stand-in)" start="0s" duration="292/24s"></video>
+            <video ref="img9" offset="10437/24s" name="Shot 38 - ronnie_front (stand-in)" start="0s" duration="396/24s"><asset-clip ref="vo3" lane="-1" offset="0s" name="vo_04_complication" start="0s" duration="3576/24s" audioRole="dialogue"/></video>
+            <video ref="img7" offset="10833/24s" name="Shot 39 - eli_front (stand-in)" start="0s" duration="486/24s"></video>
+            <video ref="img3" offset="11319/24s" name="Shot 40 - mara_front (stand-in)" start="0s" duration="631/24s"></video>
+            <video ref="img3" offset="11950/24s" name="Shot 41 - mara_front (stand-in)" start="0s" duration="57/24s"></video>
+            <video ref="img1" offset="12007/24s" name="Shot 42 - L2 (stand-in)" start="0s" duration="299/24s"></video>
+            <video ref="img1" offset="12306/24s" name="Shot 43 - L2 (stand-in)" start="0s" duration="283/24s"></video>
+            <video ref="img6" offset="12589/24s" name="Shot 44 - tess_front (stand-in)" start="0s" duration="105/24s"></video>
+            <video ref="img6" offset="12694/24s" name="Shot 45 - tess_front (stand-in)" start="0s" duration="267/24s"></video>
+            <video ref="img3" offset="12961/24s" name="Shot 46 - mara_front (stand-in)" start="0s" duration="372/24s"></video>
+            <video ref="img1" offset="13333/24s" name="Shot 47 - L2 (stand-in)" start="0s" duration="308/24s"></video>
+            <video ref="img2" offset="13641/24s" name="Shot 48 - L3 (stand-in)" start="0s" duration="251/24s"></video>
+            <video ref="img1" offset="13892/24s" name="Shot 49 - L2 (stand-in)" start="0s" duration="121/24s"></video>
+            <video ref="img2" offset="14013/24s" name="Shot 50 - L3 (stand-in)" start="0s" duration="248/24s"><asset-clip ref="vo4" lane="-1" offset="0s" name="vo_05_climax-and-reveal" start="0s" duration="3935/24s" audioRole="dialogue"/></video>
+            <video ref="img0" offset="14261/24s" name="Shot 51 - L1 (stand-in)" start="0s" duration="396/24s"></video>
+            <video ref="img1" offset="14657/24s" name="Shot 52 - L2 (stand-in)" start="0s" duration="395/24s"></video>
+            <video ref="img3" offset="15052/24s" name="Shot 53 - mara_front (stand-in)" start="0s" duration="257/24s"></video>
+            <video ref="img6" offset="15309/24s" name="Shot 54 - tess_front (stand-in)" start="0s" duration="359/24s"></video>
+            <video ref="img1" offset="15668/24s" name="Shot 55 - L2 (stand-in)" start="0s" duration="441/24s"></video>
+            <video ref="img3" offset="16109/24s" name="Shot 56 - mara_front (stand-in)" start="0s" duration="267/24s"></video>
+            <video ref="img1" offset="16376/24s" name="Shot 57 - L2 (stand-in)" start="0s" duration="533/24s"></video>
+            <video ref="img1" offset="16909/24s" name="Shot 58 - L2 (stand-in)" start="0s" duration="248/24s"></video>
+            <video ref="img0" offset="17157/24s" name="Shot 59 - L1 (stand-in)" start="0s" duration="129/24s"></video>
+            <video ref="img6" offset="17286/24s" name="Shot 60 - tess_front (stand-in)" start="0s" duration="414/24s"></video>
+            <video ref="img0" offset="17700/24s" name="Shot 61 - L1 (stand-in)" start="0s" duration="248/24s"></video>
+            <video ref="img9" offset="17948/24s" name="Shot 62 - ronnie_front (stand-in)" start="0s" duration="465/24s"><asset-clip ref="vo5" lane="-1" offset="0s" name="vo_06_ending" start="0s" duration="1439/24s" audioRole="dialogue"/></video>
+            <video ref="img12" offset="18413/24s" name="Shot 63 - L7 (stand-in)" start="0s" duration="305/24s"></video>
+            <video ref="img12" offset="18718/24s" name="Shot 64 - L7 (stand-in)" start="0s" duration="148/24s"></video>
+            <video ref="img12" offset="18866/24s" name="Shot 65 - L7 (stand-in)" start="0s" duration="226/24s"></video>
+            <video ref="img3" offset="19092/24s" name="Shot 66 - mara_front (stand-in)" start="0s" duration="295/24s"></video>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>
