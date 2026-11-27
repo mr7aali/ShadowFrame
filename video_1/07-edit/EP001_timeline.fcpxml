@@ -3,151 +3,217 @@
 <fcpxml version="1.8">
   <resources>
     <format id="fmt" name="FFVideoFormat1080p24" frameDuration="1/24s" width="1920" height="1080"/>
-    <format id="if0" name="FFVideoFormatRateUndefined" width="2752" height="1536"/>
-    <asset id="img0" name="01" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/01.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img1" name="02" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/02.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img2" name="03" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/03.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img3" name="04" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/04.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img4" name="05" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/05.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img5" name="06" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/06.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img6" name="07" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/07.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img7" name="08" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/08.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img8" name="09" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/09.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img9" name="10" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/10.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img10" name="11" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/11.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img11" name="12" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/12.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img12" name="13" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/13.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img13" name="14" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/14.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img14" name="15" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/15.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img15" name="16" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/16.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img16" name="17" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/17.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img17" name="18" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/18.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img18" name="19" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/19.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img19" name="20" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/20.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img20" name="21" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/21.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img21" name="22" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/22.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img22" name="23" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/23.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img23" name="24" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/24.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img24" name="25" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/25.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img25" name="26" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/26.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img26" name="27" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/27.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img27" name="28" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/28.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img28" name="29" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/29.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img29" name="30" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/30.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img30" name="31" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/31.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img31" name="32" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/32.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img32" name="33" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/33.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img33" name="34" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/34.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img34" name="35" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/35.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img35" name="36" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/36.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img36" name="37" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/37.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img37" name="38" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/38.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img38" name="39" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/39.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img39" name="40" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/40.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img40" name="41" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/41.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img41" name="42" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/42.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img42" name="43" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/43.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img43" name="44" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/44.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img44" name="45" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/45.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img45" name="46" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/46.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img46" name="47" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/47.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img47" name="48" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/48.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img48" name="49" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/49.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img49" name="50" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/50.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img50" name="51" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/51.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img51" name="52" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/52.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img52" name="53" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/53.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img53" name="54" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/54.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img54" name="55" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/55.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img55" name="56" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/56.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img56" name="57" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/57.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img57" name="59" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/59.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img58" name="60" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/60.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img59" name="61" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/61.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img60" name="62" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/62.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img61" name="63" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/63.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img62" name="64" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/64.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img63" name="65" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/65.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="img64" name="66" src="file:///D:/alis-lab/youtube/video_1/04-shots/assets/hook/66.jpg" start="0s" duration="0s" hasVideo="1" format="if0"/>
-    <asset id="vo0" name="vo_01_hook" src="file:///D:/alis-lab/youtube/video_1/assets/voice_stereo/vo_01_hook.wav" start="0s" duration="804/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"/>
-    <asset id="vo1" name="vo_02_setup" src="file:///D:/alis-lab/youtube/video_1/assets/voice_stereo/vo_02_setup.wav" start="0s" duration="4031/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"/>
-    <asset id="vo2" name="vo_03_investigation" src="file:///D:/alis-lab/youtube/video_1/assets/voice_stereo/vo_03_investigation.wav" start="0s" duration="5602/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"/>
-    <asset id="vo3" name="vo_04_complication" src="file:///D:/alis-lab/youtube/video_1/assets/voice_stereo/vo_04_complication.wav" start="0s" duration="3576/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"/>
-    <asset id="vo4" name="vo_05_climax-and-reveal" src="file:///D:/alis-lab/youtube/video_1/assets/voice_stereo/vo_05_climax-and-reveal.wav" start="0s" duration="3935/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"/>
-    <asset id="vo5" name="vo_06_ending" src="file:///D:/alis-lab/youtube/video_1/assets/voice_stereo/vo_06_ending.wav" start="0s" duration="1439/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"/>
-    <asset id="music" name="bed" src="file:///D:/alis-lab/youtube/video_1/assets/music/bed.mp3" start="0s" duration="19393/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"/>
+    <asset id="c1" name="shot_01" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_01.mp4" start="0s" duration="121/24s" hasVideo="1" format="fmt"/>
+    <asset id="c2" name="shot_02" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_02.mp4" start="0s" duration="209/24s" hasVideo="1" format="fmt"/>
+    <asset id="c3" name="shot_03" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_03.mp4" start="0s" duration="244/24s" hasVideo="1" format="fmt"/>
+    <asset id="c4" name="shot_04" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_04.mp4" start="0s" duration="140/24s" hasVideo="1" format="fmt"/>
+    <asset id="c5" name="shot_05" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_05.mp4" start="0s" duration="210/24s" hasVideo="1" format="fmt"/>
+    <asset id="c6" name="shot_06" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_06.mp4" start="0s" duration="259/24s" hasVideo="1" format="fmt"/>
+    <asset id="c7" name="shot_07" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_07.mp4" start="0s" duration="370/24s" hasVideo="1" format="fmt"/>
+    <asset id="c8" name="shot_08" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_08.mp4" start="0s" duration="288/24s" hasVideo="1" format="fmt"/>
+    <asset id="c9" name="shot_09" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_09.mp4" start="0s" duration="249/24s" hasVideo="1" format="fmt"/>
+    <asset id="c10" name="shot_10" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_10.mp4" start="0s" duration="175/24s" hasVideo="1" format="fmt"/>
+    <asset id="c11" name="shot_11" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_11.mp4" start="0s" duration="454/24s" hasVideo="1" format="fmt"/>
+    <asset id="c12" name="shot_12" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_12.mp4" start="0s" duration="259/24s" hasVideo="1" format="fmt"/>
+    <asset id="c13" name="shot_13" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_13.mp4" start="0s" duration="539/24s" hasVideo="1" format="fmt"/>
+    <asset id="c14" name="shot_14" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_14.mp4" start="0s" duration="310/24s" hasVideo="1" format="fmt"/>
+    <asset id="c15" name="shot_15" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_15.mp4" start="0s" duration="345/24s" hasVideo="1" format="fmt"/>
+    <asset id="c16" name="shot_16" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_16.mp4" start="0s" duration="290/24s" hasVideo="1" format="fmt"/>
+    <asset id="c17" name="shot_17" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_17.mp4" start="0s" duration="196/24s" hasVideo="1" format="fmt"/>
+    <asset id="c18" name="shot_18" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_18.mp4" start="0s" duration="353/24s" hasVideo="1" format="fmt"/>
+    <asset id="c19" name="shot_19" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_19.mp4" start="0s" duration="280/24s" hasVideo="1" format="fmt"/>
+    <asset id="c20" name="shot_20" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_20.mp4" start="0s" duration="204/24s" hasVideo="1" format="fmt"/>
+    <asset id="c21" name="shot_21" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_21.mp4" start="0s" duration="289/24s" hasVideo="1" format="fmt"/>
+    <asset id="c22" name="shot_22" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_22.mp4" start="0s" duration="423/24s" hasVideo="1" format="fmt"/>
+    <asset id="c23" name="shot_23" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_23.mp4" start="0s" duration="775/24s" hasVideo="1" format="fmt"/>
+    <asset id="c24" name="shot_24" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_24.mp4" start="0s" duration="304/24s" hasVideo="1" format="fmt"/>
+    <asset id="c25" name="shot_25" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_25.mp4" start="0s" duration="111/24s" hasVideo="1" format="fmt"/>
+    <asset id="c26" name="shot_26" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_26.mp4" start="0s" duration="329/24s" hasVideo="1" format="fmt"/>
+    <asset id="c27" name="shot_27" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_27.mp4" start="0s" duration="315/24s" hasVideo="1" format="fmt"/>
+    <asset id="c28" name="shot_28" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_28.mp4" start="0s" duration="267/24s" hasVideo="1" format="fmt"/>
+    <asset id="c29" name="shot_29" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_29.mp4" start="0s" duration="279/24s" hasVideo="1" format="fmt"/>
+    <asset id="c30" name="shot_30" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_30.mp4" start="0s" duration="124/24s" hasVideo="1" format="fmt"/>
+    <asset id="c31" name="shot_31" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_31.mp4" start="0s" duration="661/24s" hasVideo="1" format="fmt"/>
+    <asset id="c32" name="shot_32" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_32.mp4" start="0s" duration="198/24s" hasVideo="1" format="fmt"/>
+    <asset id="c33" name="shot_33" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_33.mp4" start="0s" duration="177/24s" hasVideo="1" format="fmt"/>
+    <asset id="c34" name="shot_34" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_34.mp4" start="0s" duration="221/24s" hasVideo="1" format="fmt"/>
+    <asset id="c35" name="shot_35" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_35.mp4" start="0s" duration="490/24s" hasVideo="1" format="fmt"/>
+    <asset id="c36" name="shot_36" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_36.mp4" start="0s" duration="522/24s" hasVideo="1" format="fmt"/>
+    <asset id="c37" name="shot_37" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_37.mp4" start="0s" duration="345/24s" hasVideo="1" format="fmt"/>
+    <asset id="c38" name="shot_38" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_38.mp4" start="0s" duration="420/24s" hasVideo="1" format="fmt"/>
+    <asset id="c39" name="shot_39" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_39.mp4" start="0s" duration="510/24s" hasVideo="1" format="fmt"/>
+    <asset id="c40" name="shot_40" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_40.mp4" start="0s" duration="655/24s" hasVideo="1" format="fmt"/>
+    <asset id="c41" name="shot_41" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_41.mp4" start="0s" duration="80/24s" hasVideo="1" format="fmt"/>
+    <asset id="c42" name="shot_42" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_42.mp4" start="0s" duration="324/24s" hasVideo="1" format="fmt"/>
+    <asset id="c43" name="shot_43" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_43.mp4" start="0s" duration="307/24s" hasVideo="1" format="fmt"/>
+    <asset id="c44" name="shot_44" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_44.mp4" start="0s" duration="129/24s" hasVideo="1" format="fmt"/>
+    <asset id="c45" name="shot_45" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_45.mp4" start="0s" duration="291/24s" hasVideo="1" format="fmt"/>
+    <asset id="c46" name="shot_46" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_46.mp4" start="0s" duration="396/24s" hasVideo="1" format="fmt"/>
+    <asset id="c47" name="shot_47" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_47.mp4" start="0s" duration="331/24s" hasVideo="1" format="fmt"/>
+    <asset id="c48" name="shot_48" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_48.mp4" start="0s" duration="275/24s" hasVideo="1" format="fmt"/>
+    <asset id="c49" name="shot_49" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_49.mp4" start="0s" duration="146/24s" hasVideo="1" format="fmt"/>
+    <asset id="c50" name="shot_50" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_50.mp4" start="0s" duration="250/24s" hasVideo="1" format="fmt"/>
+    <asset id="c51" name="shot_51" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_51.mp4" start="0s" duration="467/24s" hasVideo="1" format="fmt"/>
+    <asset id="c52" name="shot_52" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_52.mp4" start="0s" duration="434/24s" hasVideo="1" format="fmt"/>
+    <asset id="c53" name="shot_53" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_53.mp4" start="0s" duration="234/24s" hasVideo="1" format="fmt"/>
+    <asset id="c54" name="shot_54" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_54.mp4" start="0s" duration="426/24s" hasVideo="1" format="fmt"/>
+    <asset id="c55" name="shot_55" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_55.mp4" start="0s" duration="408/24s" hasVideo="1" format="fmt"/>
+    <asset id="c56" name="shot_56" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_56.mp4" start="0s" duration="272/24s" hasVideo="1" format="fmt"/>
+    <asset id="c57" name="shot_57" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_57.mp4" start="0s" duration="578/24s" hasVideo="1" format="fmt"/>
+    <asset id="c58" name="shot_58" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_58.mp4" start="0s" duration="283/24s" hasVideo="1" format="fmt"/>
+    <asset id="c59" name="shot_59" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_59.mp4" start="0s" duration="197/24s" hasVideo="1" format="fmt"/>
+    <asset id="c60" name="shot_60" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_60.mp4" start="0s" duration="405/24s" hasVideo="1" format="fmt"/>
+    <asset id="c61" name="shot_61" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_61.mp4" start="0s" duration="269/24s" hasVideo="1" format="fmt"/>
+    <asset id="c62" name="shot_62" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_62.mp4" start="0s" duration="439/24s" hasVideo="1" format="fmt"/>
+    <asset id="c63" name="shot_63" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_63.mp4" start="0s" duration="387/24s" hasVideo="1" format="fmt"/>
+    <asset id="c64" name="shot_64" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_64.mp4" start="0s" duration="180/24s" hasVideo="1" format="fmt"/>
+    <asset id="c65" name="shot_65" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_65.mp4" start="0s" duration="223/24s" hasVideo="1" format="fmt"/>
+    <asset id="c66" name="shot_66" src="file:///D:/alis-lab/youtube/video_1/assets/clips/shot_66.mp4" start="0s" duration="330/24s" hasVideo="1" format="fmt"/>
+    <asset id="v0" name="vo_01_hook" src="file:///D:/alis-lab/youtube/video_1/assets/voice_stereo/vo_01_hook.wav" start="0s" duration="803/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44.1k"/>
+    <asset id="v1" name="vo_02_setup" src="file:///D:/alis-lab/youtube/video_1/assets/voice_stereo/vo_02_setup.wav" start="0s" duration="4031/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44.1k"/>
+    <asset id="v2" name="vo_03_investigation" src="file:///D:/alis-lab/youtube/video_1/assets/voice_stereo/vo_03_investigation.wav" start="0s" duration="5601/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44.1k"/>
+    <asset id="v3" name="vo_04_complication" src="file:///D:/alis-lab/youtube/video_1/assets/voice_stereo/vo_04_complication.wav" start="0s" duration="3576/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44.1k"/>
+    <asset id="v4" name="vo_05_climax-and-reveal" src="file:///D:/alis-lab/youtube/video_1/assets/voice_stereo/vo_05_climax-and-reveal.wav" start="0s" duration="3935/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44.1k"/>
+    <asset id="v5" name="vo_06_ending" src="file:///D:/alis-lab/youtube/video_1/assets/voice_stereo/vo_06_ending.wav" start="0s" duration="1438/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44.1k"/>
+    <asset id="music" name="music bed" src="file:///D:/alis-lab/youtube/video_1/assets/music/bed.mp3" start="0s" duration="19393/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44.1k"/>
+    <effect id="dissolve" name="Cross Dissolve" uid="FxPlug:4731E73A-8DAC-4113-9A30-AE85B1761265"/>
   </resources>
   <library>
     <event name="EP001">
-      <project name="EP001 - full timeline">
+      <project name="EP001 - edit (motion + dissolves)">
         <sequence format="fmt" duration="19387/24s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
           <spine>
-            <video ref="img0" offset="0/24s" name="Shot 01" start="0s" duration="131/24s"><asset-clip ref="vo0" lane="-1" offset="0s" name="vo_01_hook" start="0s" duration="804/24s" audioRole="dialogue"/><asset-clip ref="music" lane="-2" offset="0s" name="music bed" start="0s" duration="19387/24s" audioRole="music"/></video>
-            <video ref="img1" offset="131/24s" name="Shot 02" start="0s" duration="171/24s"></video>
-            <video ref="img2" offset="302/24s" name="Shot 03" start="0s" duration="211/24s"></video>
-            <video ref="img3" offset="513/24s" name="Shot 04" start="0s" duration="120/24s"></video>
-            <video ref="img4" offset="633/24s" name="Shot 05" start="0s" duration="171/24s"></video>
-            <video ref="img5" offset="804/24s" name="Shot 06" start="0s" duration="263/24s"><asset-clip ref="vo1" lane="-1" offset="0s" name="vo_02_setup" start="0s" duration="4031/24s" audioRole="dialogue"/></video>
-            <video ref="img6" offset="1067/24s" name="Shot 07" start="0s" duration="316/24s"></video>
-            <video ref="img7" offset="1383/24s" name="Shot 08" start="0s" duration="284/24s"></video>
-            <video ref="img8" offset="1667/24s" name="Shot 09" start="0s" duration="179/24s"></video>
-            <video ref="img9" offset="1846/24s" name="Shot 10" start="0s" duration="189/24s"></video>
-            <video ref="img10" offset="2035/24s" name="Shot 11" start="0s" duration="421/24s"></video>
-            <video ref="img11" offset="2456/24s" name="Shot 12" start="0s" duration="242/24s"></video>
-            <video ref="img12" offset="2698/24s" name="Shot 13" start="0s" duration="474/24s"></video>
-            <video ref="img13" offset="3172/24s" name="Shot 14" start="0s" duration="337/24s"></video>
-            <video ref="img14" offset="3509/24s" name="Shot 15" start="0s" duration="305/24s"></video>
-            <video ref="img15" offset="3814/24s" name="Shot 16" start="0s" duration="284/24s"></video>
-            <video ref="img16" offset="4098/24s" name="Shot 17" start="0s" duration="148/24s"></video>
-            <video ref="img17" offset="4246/24s" name="Shot 18" start="0s" duration="315/24s"></video>
-            <video ref="img18" offset="4561/24s" name="Shot 19" start="0s" duration="274/24s"></video>
-            <video ref="img19" offset="4835/24s" name="Shot 20" start="0s" duration="179/24s"><asset-clip ref="vo2" lane="-1" offset="0s" name="vo_03_investigation" start="0s" duration="5602/24s" audioRole="dialogue"/></video>
-            <video ref="img20" offset="5014/24s" name="Shot 21" start="0s" duration="283/24s"></video>
-            <video ref="img21" offset="5297/24s" name="Shot 22" start="0s" duration="387/24s"></video>
-            <video ref="img22" offset="5684/24s" name="Shot 23" start="0s" duration="707/24s"></video>
-            <video ref="img23" offset="6391/24s" name="Shot 24" start="0s" duration="340/24s"></video>
-            <video ref="img24" offset="6731/24s" name="Shot 25" start="0s" duration="75/24s"></video>
-            <video ref="img25" offset="6806/24s" name="Shot 26" start="0s" duration="292/24s"></video>
-            <video ref="img26" offset="7098/24s" name="Shot 27" start="0s" duration="265/24s"></video>
-            <video ref="img27" offset="7363/24s" name="Shot 28" start="0s" duration="282/24s"></video>
-            <video ref="img28" offset="7645/24s" name="Shot 29" start="0s" duration="264/24s"></video>
-            <video ref="img29" offset="7909/24s" name="Shot 30" start="0s" duration="114/24s"></video>
-            <video ref="img30" offset="8023/24s" name="Shot 31" start="0s" duration="584/24s"></video>
-            <video ref="img31" offset="8607/24s" name="Shot 32" start="0s" duration="180/24s"></video>
-            <video ref="img32" offset="8787/24s" name="Shot 33" start="0s" duration="198/24s"></video>
-            <video ref="img33" offset="8985/24s" name="Shot 34" start="0s" duration="160/24s"></video>
-            <video ref="img34" offset="9145/24s" name="Shot 35" start="0s" duration="453/24s"></video>
-            <video ref="img35" offset="9598/24s" name="Shot 36" start="0s" duration="547/24s"></video>
-            <video ref="img36" offset="10145/24s" name="Shot 37" start="0s" duration="292/24s"></video>
-            <video ref="img37" offset="10437/24s" name="Shot 38" start="0s" duration="396/24s"><asset-clip ref="vo3" lane="-1" offset="0s" name="vo_04_complication" start="0s" duration="3576/24s" audioRole="dialogue"/></video>
-            <video ref="img38" offset="10833/24s" name="Shot 39" start="0s" duration="486/24s"></video>
-            <video ref="img39" offset="11319/24s" name="Shot 40" start="0s" duration="631/24s"></video>
-            <video ref="img40" offset="11950/24s" name="Shot 41" start="0s" duration="57/24s"></video>
-            <video ref="img41" offset="12007/24s" name="Shot 42" start="0s" duration="299/24s"></video>
-            <video ref="img42" offset="12306/24s" name="Shot 43" start="0s" duration="283/24s"></video>
-            <video ref="img43" offset="12589/24s" name="Shot 44" start="0s" duration="105/24s"></video>
-            <video ref="img44" offset="12694/24s" name="Shot 45" start="0s" duration="267/24s"></video>
-            <video ref="img45" offset="12961/24s" name="Shot 46" start="0s" duration="372/24s"></video>
-            <video ref="img46" offset="13333/24s" name="Shot 47" start="0s" duration="308/24s"></video>
-            <video ref="img47" offset="13641/24s" name="Shot 48" start="0s" duration="251/24s"></video>
-            <video ref="img48" offset="13892/24s" name="Shot 49" start="0s" duration="121/24s"></video>
-            <video ref="img49" offset="14013/24s" name="Shot 50" start="0s" duration="248/24s"><asset-clip ref="vo4" lane="-1" offset="0s" name="vo_05_climax-and-reveal" start="0s" duration="3935/24s" audioRole="dialogue"/></video>
-            <video ref="img50" offset="14261/24s" name="Shot 51" start="0s" duration="396/24s"></video>
-            <video ref="img51" offset="14657/24s" name="Shot 52" start="0s" duration="395/24s"></video>
-            <video ref="img52" offset="15052/24s" name="Shot 53" start="0s" duration="257/24s"></video>
-            <video ref="img53" offset="15309/24s" name="Shot 54" start="0s" duration="359/24s"></video>
-            <video ref="img54" offset="15668/24s" name="Shot 55" start="0s" duration="441/24s"></video>
-            <video ref="img55" offset="16109/24s" name="Shot 56" start="0s" duration="267/24s"></video>
-            <video ref="img56" offset="16376/24s" name="Shot 57" start="0s" duration="533/24s"></video>
-            <video ref="img17" offset="16909/24s" name="Shot 58 (uses shot 18)" start="0s" duration="248/24s"></video>
-            <video ref="img57" offset="17157/24s" name="Shot 59" start="0s" duration="129/24s"></video>
-            <video ref="img58" offset="17286/24s" name="Shot 60" start="0s" duration="414/24s"></video>
-            <video ref="img59" offset="17700/24s" name="Shot 61" start="0s" duration="248/24s"></video>
-            <video ref="img60" offset="17948/24s" name="Shot 62" start="0s" duration="465/24s"><asset-clip ref="vo5" lane="-1" offset="0s" name="vo_06_ending" start="0s" duration="1439/24s" audioRole="dialogue"/></video>
-            <video ref="img61" offset="18413/24s" name="Shot 63" start="0s" duration="305/24s"></video>
-            <video ref="img62" offset="18718/24s" name="Shot 64" start="0s" duration="148/24s"></video>
-            <video ref="img63" offset="18866/24s" name="Shot 65" start="0s" duration="226/24s"></video>
-            <video ref="img64" offset="19092/24s" name="Shot 66" start="0s" duration="295/24s"></video>
+            <asset-clip ref="c1" offset="0/24s" name="Shot 01" start="12/24s" duration="97/24s" format="fmt"><asset-clip ref="v0" lane="-1" offset="12/24s" name="vo_01_hook" start="0s" duration="803/24s" audioRole="dialogue"/><asset-clip ref="music" lane="-2" offset="12/24s" name="music bed" start="0s" duration="19387/24s" audioRole="music"/></asset-clip>
+            <transition name="Cross Dissolve" offset="91/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c2" offset="97/24s" name="Shot 02" start="12/24s" duration="185/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="276/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c3" offset="282/24s" name="Shot 03" start="12/24s" duration="220/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="496/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c4" offset="502/24s" name="Shot 04" start="12/24s" duration="116/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="612/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c5" offset="618/24s" name="Shot 05" start="12/24s" duration="186/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="792/24s" duration="24/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c6" offset="804/24s" name="Shot 06" start="12/24s" duration="235/24s" format="fmt"><asset-clip ref="v1" lane="-1" offset="12/24s" name="vo_02_setup" start="0s" duration="4031/24s" audioRole="dialogue"/></asset-clip>
+            <transition name="Cross Dissolve" offset="1033/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c7" offset="1039/24s" name="Shot 07" start="12/24s" duration="346/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="1379/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c8" offset="1385/24s" name="Shot 08" start="12/24s" duration="264/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="1643/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c9" offset="1649/24s" name="Shot 09" start="12/24s" duration="225/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="1868/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c10" offset="1874/24s" name="Shot 10" start="12/24s" duration="151/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="2019/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c11" offset="2025/24s" name="Shot 11" start="12/24s" duration="430/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="2449/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c12" offset="2455/24s" name="Shot 12" start="12/24s" duration="235/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="2684/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c13" offset="2690/24s" name="Shot 13" start="12/24s" duration="515/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="3199/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c14" offset="3205/24s" name="Shot 14" start="12/24s" duration="286/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="3485/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c15" offset="3491/24s" name="Shot 15" start="12/24s" duration="321/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="3806/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c16" offset="3812/24s" name="Shot 16" start="12/24s" duration="266/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="4072/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c17" offset="4078/24s" name="Shot 17" start="12/24s" duration="172/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="4244/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c18" offset="4250/24s" name="Shot 18" start="12/24s" duration="329/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="4573/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c19" offset="4579/24s" name="Shot 19" start="12/24s" duration="256/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="4823/24s" duration="24/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c20" offset="4835/24s" name="Shot 20" start="12/24s" duration="180/24s" format="fmt"><asset-clip ref="v2" lane="-1" offset="12/24s" name="vo_03_investigation" start="0s" duration="5601/24s" audioRole="dialogue"/></asset-clip>
+            <transition name="Cross Dissolve" offset="5009/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c21" offset="5015/24s" name="Shot 21" start="12/24s" duration="265/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="5274/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c22" offset="5280/24s" name="Shot 22" start="12/24s" duration="399/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="5673/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c23" offset="5679/24s" name="Shot 23" start="12/24s" duration="751/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="6424/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c24" offset="6430/24s" name="Shot 24" start="12/24s" duration="280/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="6704/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c25" offset="6710/24s" name="Shot 25" start="12/24s" duration="87/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="6791/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c26" offset="6797/24s" name="Shot 26" start="12/24s" duration="305/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="7096/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c27" offset="7102/24s" name="Shot 27" start="12/24s" duration="291/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="7387/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c28" offset="7393/24s" name="Shot 28" start="12/24s" duration="243/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="7630/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c29" offset="7636/24s" name="Shot 29" start="12/24s" duration="255/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="7885/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c30" offset="7891/24s" name="Shot 30" start="12/24s" duration="100/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="7985/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c31" offset="7991/24s" name="Shot 31" start="12/24s" duration="637/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="8622/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c32" offset="8628/24s" name="Shot 32" start="12/24s" duration="174/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="8796/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c33" offset="8802/24s" name="Shot 33" start="12/24s" duration="153/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="8949/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c34" offset="8955/24s" name="Shot 34" start="12/24s" duration="197/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="9146/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c35" offset="9152/24s" name="Shot 35" start="12/24s" duration="466/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="9612/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c36" offset="9618/24s" name="Shot 36" start="12/24s" duration="498/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="10110/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c37" offset="10116/24s" name="Shot 37" start="12/24s" duration="321/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="10425/24s" duration="24/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c38" offset="10437/24s" name="Shot 38" start="12/24s" duration="396/24s" format="fmt"><asset-clip ref="v3" lane="-1" offset="12/24s" name="vo_04_complication" start="0s" duration="3576/24s" audioRole="dialogue"/></asset-clip>
+            <transition name="Cross Dissolve" offset="10827/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c39" offset="10833/24s" name="Shot 39" start="12/24s" duration="486/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="11313/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c40" offset="11319/24s" name="Shot 40" start="12/24s" duration="631/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="11944/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c41" offset="11950/24s" name="Shot 41" start="12/24s" duration="56/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="12000/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c42" offset="12006/24s" name="Shot 42" start="12/24s" duration="300/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="12300/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c43" offset="12306/24s" name="Shot 43" start="12/24s" duration="283/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="12583/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c44" offset="12589/24s" name="Shot 44" start="12/24s" duration="105/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="12688/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c45" offset="12694/24s" name="Shot 45" start="12/24s" duration="267/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="12955/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c46" offset="12961/24s" name="Shot 46" start="12/24s" duration="372/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="13327/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c47" offset="13333/24s" name="Shot 47" start="12/24s" duration="307/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="13634/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c48" offset="13640/24s" name="Shot 48" start="12/24s" duration="251/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="13885/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c49" offset="13891/24s" name="Shot 49" start="12/24s" duration="122/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="14001/24s" duration="24/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c50" offset="14013/24s" name="Shot 50" start="12/24s" duration="226/24s" format="fmt"><asset-clip ref="v4" lane="-1" offset="12/24s" name="vo_05_climax-and-reveal" start="0s" duration="3935/24s" audioRole="dialogue"/></asset-clip>
+            <transition name="Cross Dissolve" offset="14233/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c51" offset="14239/24s" name="Shot 51" start="12/24s" duration="443/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="14676/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c52" offset="14682/24s" name="Shot 52" start="12/24s" duration="410/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="15086/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c53" offset="15092/24s" name="Shot 53" start="12/24s" duration="210/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="15296/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c54" offset="15302/24s" name="Shot 54" start="12/24s" duration="402/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="15698/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c55" offset="15704/24s" name="Shot 55" start="12/24s" duration="384/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="16082/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c56" offset="16088/24s" name="Shot 56" start="12/24s" duration="248/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="16330/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c57" offset="16336/24s" name="Shot 57" start="12/24s" duration="554/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="16884/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c58" offset="16890/24s" name="Shot 58" start="12/24s" duration="259/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="17143/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c59" offset="17149/24s" name="Shot 59" start="12/24s" duration="173/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="17316/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c60" offset="17322/24s" name="Shot 60" start="12/24s" duration="381/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="17697/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c61" offset="17703/24s" name="Shot 61" start="12/24s" duration="245/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="17936/24s" duration="24/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c62" offset="17948/24s" name="Shot 62" start="12/24s" duration="415/24s" format="fmt"><asset-clip ref="v5" lane="-1" offset="12/24s" name="vo_06_ending" start="0s" duration="1438/24s" audioRole="dialogue"/></asset-clip>
+            <transition name="Cross Dissolve" offset="18357/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c63" offset="18363/24s" name="Shot 63" start="12/24s" duration="363/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="18720/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c64" offset="18726/24s" name="Shot 64" start="12/24s" duration="156/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="18876/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c65" offset="18882/24s" name="Shot 65" start="12/24s" duration="199/24s" format="fmt"></asset-clip>
+            <transition name="Cross Dissolve" offset="19075/24s" duration="12/24s"><filter-video ref="dissolve" name="Cross Dissolve"/></transition>
+            <asset-clip ref="c66" offset="19081/24s" name="Shot 66" start="12/24s" duration="306/24s" format="fmt"></asset-clip>
           </spine>
         </sequence>
       </project>
