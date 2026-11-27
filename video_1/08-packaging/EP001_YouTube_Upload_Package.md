@@ -205,3 +205,29 @@ Scripts: `video_1/09-shorts/shorts-scripts.md`
 - **Day 3–7:** YouTube Studio → Analytics → Reach. If impressions click-through rate is **under 4%**, change the thumbnail or switch to a backup title.
 - **Traffic source → YouTube search:** note which search terms brought viewers and reuse them in the next episode.
 - **Audience → "When your viewers are on YouTube":** after a few uploads, move the publish time just before your viewers' busiest hours.
+
+---
+
+## 10. Channel description (one-time setup)
+
+YouTube Studio → **Customization → Basic info → Description** (830 / 1,000 characters):
+
+```text
+Original murder mystery stories, narrated — set in the snowbound small town of Pine Hollow, Minnesota.
+
+Every episode is a new case: a dark, slow-burn detective mystery story with real clues, real suspects, and a twist you can solve before the detective does. Follow Detective Mara Quinn and Deputy Eli Booker through the Pine Hollow Files — small-town crime thrillers for adults who love whodunits, mystery story narration, and detective stories to fall asleep to.
+
+🕰 New case every Saturday · 6 PM Eastern
+🔎 Listen closely. Every clue matters.
+🔔 Subscribe and start with Case 001: The Clock That Stopped at 9:14.
+
+All stories, characters, and places are fictional. Any resemblance to real people or events is coincidental. Visuals and narration are created with the help of AI tools and written, edited, and directed by a human.
+```
+
+**Channel keywords** (YouTube Studio → Settings → Channel → Keywords):
+
+```text
+murder mystery stories, detective mystery stories, mystery story narration, small town mystery, crime thriller stories, whodunit, detective stories to fall asleep to, fictional crime stories, Pine Hollow Files
+```
+
+*Only promise "every Saturday" if you can keep that schedule — change the line to "New cases every month" if not.*
